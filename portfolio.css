@@ -1,0 +1,20 @@
+.portfolio-page{background:var(--paper)}
+.portfolio-intro{padding-top:clamp(170px,18vw,270px);padding-bottom:clamp(70px,9vw,140px)}
+.portfolio-label{color:var(--red);font-size:clamp(16px,1.4vw,22px);margin-bottom:24px}
+.portfolio-intro h1{font-size:clamp(58px,10vw,150px);line-height:.88;letter-spacing:-.06em;max-width:1000px}
+.portfolio-intro h1 em{font-style:normal;color:var(--red)}
+.portfolio-summary{max-width:520px;margin-top:42px;font-size:clamp(20px,2vw,29px);line-height:1.15}
+.portfolio-grid{padding-block:0 clamp(90px,12vw,180px)}
+.portfolio-grid .title-row{border-top:1px solid #d8d0c4;padding-top:22px}
+.portfolio-grid .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(42px,6vw,92px) 3%}
+.portfolio-grid .card{width:100%;display:block}
+.portfolio-grid .card .cover{overflow:hidden;aspect-ratio:1.35;border-radius:20px;background:var(--cream)}
+.portfolio-grid .card img{height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.portfolio-grid .card:hover img{transform:scale(1.04)}
+.portfolio-grid .card h3{font-size:clamp(24px,2.3vw,36px);margin-top:18px}
+.portfolio-grid .card span{display:block;font-size:clamp(17px,1.4vw,22px);margin-top:7px;color:#765f55}
+.portfolio-page footer{padding-block:44px;background:var(--ink);color:var(--cream)}
+.portfolio-page footer .wrap{display:flex;justify-content:space-between;gap:30px;align-items:end}
+.portfolio-page .footerlinks{display:flex;gap:30px;flex-wrap:wrap}
+.portfolio-page footer a:hover{color:var(--red)}
+@media(max-width:700px){.portfolio-grid .gallery{grid-template-columns:1fr;gap:52px}.portfolio-grid .card .cover{border-radius:14px}.portfolio-page footer .wrap{display:block}.portfolio-page footer small{display:block;margin-top:28px}}

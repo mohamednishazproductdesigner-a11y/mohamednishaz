@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio — Mohamed Nishaz</title>
+<meta name="description" content="Selected product design case studies by Mohamed Nishaz.">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="portfolio.css">
+</head>
+<body class="portfolio-page">
+<header id="header">
+<div class="bar wrap">
+<a class="logo" href="index.html#home" aria-label="Mohamed Nishaz home"><img src="assets/mark.svg" alt=""></a>
+<nav class="mainnav" aria-label="Main"><a href="index.html#home">Home</a><i></i><a href="index.html#about">Story</a><i></i><a href="index.html#thinking">Thinking</a><i></i><a href="portfolio.html" aria-current="location">Portfolio</a></nav>
+<div class="tools"><a href="mailto:mohamednishazproductdesigner@gmail.com" class="talk" data-copy-email="mohamednishazproductdesigner@gmail.com">Let’s Talk</a></div>
+</div>
+</header>
+<main>
+<section class="portfolio-intro wrap">
+<p class="portfolio-label">Product design / Selected work</p>
+<h1>Thoughtful products,<br><em>built to be useful.</em></h1>
+<p class="portfolio-summary">A collection of mobile, web and design-system work across fitness, healthcare, agriculture and everyday products.</p>
+</section>
+<section class="portfolio-grid work" aria-labelledby="portfolio-title">
+<div class="wrap">
+<div class="title-row"><h2 id="portfolio-title">All work</h2><a class="line" href="index.html#home">Back home</a></div>
+<div class="gallery all" aria-label="All case studies">
+<a class="card" href="case-studies/circlo.html"><div class="cover"><img src="assets/circlo.webp" alt="Circlo social calendar"></div><div class="caption"><h3>Circlo</h3><span>Social calendar · Mobile UX</span></div></a>
+<a class="card" href="case-studies/kinetic.html"><div class="cover"><img src="assets/kinetic.webp" alt="Kinetic fitness app"></div><div class="caption"><h3>Kinetic</h3><span>Gym membership · iOS &amp; Android</span></div></a>
+<a class="card" href="case-studies/terralens.html"><div class="cover"><img src="assets/terralens.webp" alt="TerraLens agriculture dashboard"></div><div class="caption"><h3>TerraLens</h3><span>Agriculture and mapping · Web dashboard</span></div></a>
+<a class="card" href="case-studies/fit-assistant.html"><div class="cover"><img src="assets/fit-assistant.jpg" alt="Fit Assistant size finder"></div><div class="caption"><h3>Fit Assistant</h3><span>Size finder · Responsive web</span></div></a>
+<a class="card" href="case-studies/amazon-review.html"><div class="cover"><img src="assets/amazon-review.webp" alt="Amazon review experience"></div><div class="caption"><h3>Amazon Review Experience</h3><span>Product reviews · Mobile concept</span></div></a>
+<a class="card" href="case-studies/pulsewise.html"><div class="cover"><img src="assets/pulsewise.svg" alt="Pulsewise healthcare education"></div><div class="caption"><h3>Pulsewise</h3><span>Healthcare education · Mobile, web and admin</span></div></a>
+<a class="card" href="case-studies/lumen.html"><div class="cover"><img src="assets/lumen.webp" alt="Lumen Learning Scan dashboard"></div><div class="caption"><h3>Lumen Learning Scan</h3><span>Student research · Analytics dashboard</span></div></a>
+<a class="card" href="case-studies/store-admin.html"><div class="cover"><img src="assets/store-admin.webp" alt="Store admin portal"></div><div class="caption"><h3>Store Admin Portal</h3><span>Gaming and rewards · Desktop web</span></div></a>
+<a class="card" href="case-studies/design-handoff.html"><div class="cover"><img src="assets/wireframe-review.webp" alt="Design handoff workflow"></div><div class="caption"><h3>Design Handoff</h3><span>Design operations · Workflow and standards</span></div></a>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><div class="footerlinks"><a href="mailto:mohamednishazproductdesigner@gmail.com">mohamednishazproductdesigner@gmail.com</a><a href="mailto:mohamednishazproductdesigner@gmail.com" data-copy-email="mohamednishazproductdesigner@gmail.com">Let’s talk</a></div><small>© 2026 Mohamed Nishaz</small></div></footer>
+<script>document.querySelectorAll('[data-copy-email]').forEach(link=>link.addEventListener('click',()=>navigator.clipboard?.writeText(link.dataset.copyEmail).catch(()=>{})));</script>
+</body>
+</html>

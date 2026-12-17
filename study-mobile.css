@@ -1,0 +1,14 @@
+@media (max-width:900px){
+ .hero#top{height:clamp(715px, calc(108vw + 310px),860px);min-height:0}
+ .hero#top h1{white-space:nowrap;left:6%;top:62px;font-size:clamp(44px,16.5vw,98px);letter-spacing:.045em}
+ .hero#top .tag{top:calc(67px + min(16.5vw,98px));left:6%;font-size:clamp(10px,3.2vw,16px);letter-spacing:.34em}
+ .hero#top .phones{height:min(82vw,423px);width:min(91%,475px);top:calc(110px + min(16.5vw,98px));right:50%;translate:50% 0;opacity:1}
+ .hero#top .phones .phone{width:36%}
+ .hero#top .desc{left:6%;bottom:28px;width:88%;max-width:520px;font-size:17px}
+ .hero#top .aibadge{left:6%;bottom:148px}
+ .hero#top .ndachip{top:15px;left:6%;font-size:11px}
+ .hero#top .lshots{left:6%;right:auto;top:calc(106px + min(16.5vw,98px));width:min(87vw,520px);height:min(82vw,430px);opacity:1}
+ #tldr .tl{grid-template-columns:1fr}
+}
+@media (max-width:360px){.hero#top .desc{font-size:16px}.hero#top .aibadge{bottom:166px}}
+@media(prefers-reduced-motion:reduce){.hero#top *{opacity:1!important;transform:none!important;animation:none!important}}
