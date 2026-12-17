@@ -112,7 +112,7 @@ let project=0,all=false;
 const galleryDots=dots($('.control .dots'),projects,i=>show(i));
 projects.forEach(([name,slug,desc,img],i)=>{
  const a=document.createElement('a');a.className='card';a.href='case-studies/'+slug+'.html';a.innerHTML='<div class="cover"><img loading="lazy" src="assets/'+img+'" alt=""></div><div class="caption"><h3>'+name+'</h3><span>'+desc+'</span></div>';
- a.onclick=e=>{if(i!==project&&!all&&!e.metaKey&&!e.ctrlKey){e.preventDefault();show(i)}else{try{sessionStorage.setItem('work-view',JSON.stringify([i,all]))}catch{}}};gallery.append(a)
+ a.onclick=()=>{try{sessionStorage.setItem('work-view',JSON.stringify([i,false]))}catch{}};gallery.append(a)
 });
 function show(i){
  project=(i+projects.length)%projects.length;
