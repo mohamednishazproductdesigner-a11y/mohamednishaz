@@ -129,8 +129,11 @@ swipe(gallery,n=>{if(!all)show(project+n)});
 try{if(location.hash==='#projects'||performance.getEntriesByType('navigation')[0].type==='back_forward'){[project,all]=JSON.parse(sessionStorage.getItem('work-view'))||[0,false]}}catch{}
 show(project);
 for(const [node,handle] of [[$('.work'),n=>{if(!all)show(project+n)}],[$('.skills'),n=>selectSkill(skill+n)]])node.addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();handle(e.key==='ArrowRight'?1:-1)}});
-const vidObserver=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{if(!isIntersecting)target.pause();else if(!motion.matches&&target.muted)target.play().catch(()=>{})}),{threshold:.32});
-$$('video').forEach(v=>vidObserver.observe(v));
+const videos=$$('video');
+const playVisibleVideo=video=>{if(!motion.matches&&video.muted)video.play().catch(()=>{})};
+const vidObserver=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{if(isIntersecting)playVisibleVideo(target);else target.pause()}),{threshold:.32});
+videos.forEach(video=>{video.autoplay=false;vidObserver.observe(video)});
+motion.addEventListener('change',()=>videos.forEach(video=>{if(motion.matches)video.pause();else if(video.getBoundingClientRect().top<innerHeight&&video.getBoundingClientRect().bottom>0)playVisibleVideo(video)}));
 $$('details').forEach((d,i)=>d.ontoggle=()=>{if(d.open){$$('details').forEach(other=>{if(other!==d)other.open=false});$('.mindset img').src='assets/'+['character-thinking-notes','character-presenting','character-thinking-laptop','character-presenting'][i]+'.webp'}});
 const copy=$('#copy');
 copy.onclick=async()=>{const mail=$('.mail a');try{await navigator.clipboard.writeText(mail.textContent);copy.textContent='Copied!'}catch{const range=document.createRange();range.selectNodeContents(mail);getSelection().removeAllRanges();getSelection().addRange(range);copy.textContent='Email selected'}setTimeout(()=>copy.textContent='Copy email',2200)};
