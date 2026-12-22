@@ -1,5 +1,5 @@
 (()=>{
- const names=[['circlo','Circlo'],['kinetic','Kinetic'],['terralens','TerraLens'],['fit-assistant','Fit Assistant'],['amazon-review','Amazon Review Experience'],['pulsewise','Pulsewise'],['lumen','Lumen Learning Scan'],['store-admin','Store Admin Portal'],['design-handoff','Design Handoff']];
+ const names=[['air-arabia','Air Arabia'],['circlo','Circlo'],['kinetic','Kinetic'],['terralens','TerraLens'],['fit-assistant','Fit Assistant'],['amazon-review','Amazon Review Experience'],['pulsewise','Pulsewise'],['lumen','Lumen Learning Scan'],['store-admin','Store Admin Portal'],['design-handoff','Design Handoff']];
  const current=location.pathname.split('/').pop().replace('.html','');
  const next=names[(names.findIndex(([slug])=>slug===current)+1)%names.length];
  const slides=['kinetic','terralens'].includes(current);

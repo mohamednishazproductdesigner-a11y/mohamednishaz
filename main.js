@@ -97,6 +97,7 @@ function selectJob(i){
 }
 selectJob(0);
 const projects=[
+ ['Air Arabia','air-arabia','Flight booking · Independent UX study','air-arabia/cover.webp'],
  ['Circlo','circlo','Social calendar · Mobile UX','circlo.webp'],
  ['Kinetic','kinetic','Gym membership · iOS & Android','kinetic.webp'],
  ['TerraLens','terralens','Agriculture and mapping · Web dashboard','terralens.webp'],

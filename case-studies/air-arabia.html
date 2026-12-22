@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Air Arabia — Homepage UX study by Mohamed Nishaz</title>
+<meta name="description" content="Seven homepage concepts for Air Arabia. A desktop booking comparison, passenger feedback, and my AI-assisted process in Figma.">
+<meta property="og:title" content="Air Arabia — A clearer way to book">
+<meta property="og:image" content="https://mohamednishaz.netlify.app/assets/air-arabia/cover.webp">
+<meta name="theme-color" content="#faf9f4">
+<link rel="icon" href="../assets/mark.svg">
+<link rel="preload" href="../assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="air-arabia.css">
+<script src="../case-study-shell.js" defer></script>
+<script src="air-arabia.js" defer></script>
+</head>
+<body id="top">
+<div data-portfolio-shell="header"></div>
+<main>
+  <section class="mast">
+    <img class="plane" src="../assets/air-arabia/sky.webp" width="1584" height="672" alt="Air Arabia aircraft above the clouds" fetchpriority="high">
+    <div class="wrap lead">
+      <div class="eyebrow">Independent UX study &nbsp; / &nbsp; 2026</div>
+      <h1>Air Arabia<span>.</span></h1>
+      <p>A homepage for people booking a flight and those who already have one.</p>
+      <a href="#compare" class="pill">See the redesign <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+  <dl class="wrap facts">
+    <div><dt>Designer</dt><dd>Mohamed Nishaz</dd></div>
+    <div><dt>Scope</dt><dd>UAE desktop homepage</dd></div>
+    <div><dt>Tools</dt><dd>ChatGPT + Figma</dd></div>
+    <div><dt>Deliverable</dt><dd><a class="link" href="../assets/air-arabia/Air-Arabia-UX.pdf" download>15-page PDF ↓</a></dd></div>
+  </dl>
+  <section class="wrap section" id="compare">
+    <div class="spread"><div><div class="eyebrow">01 &nbsp; / &nbsp; The first screen</div><h2>Can you see the <br>search button?</h2></div>
+    <p>In the UAE desktop view, the campaign and rewards banner left only the top of the search button visible. I moved the rewards offer down the page and put check-in, flight status and booking management beside search.</p></div>
+    <figure>
+      <div class="viewer" id="viewer">
+        <img src="../assets/air-arabia/1.webp" width="1512" height="2632" alt="Window seat redesign with the entire booking panel in view">
+        <img class="before" src="../assets/air-arabia/0.webp" width="1512" height="2598" alt="Reconstruction of the original homepage with only part of the search button visible">
+        <div class="divider" aria-hidden="true"><span>↔</span></div>
+        <input type="range" min="0" max="100" value="37" id="split" aria-label="Amount of original homepage shown" aria-describedby="how">
+      </div>
+      <figcaption><button class="link" id="original">Show before</button><span id="how">Drag to compare</span><button class="link" id="new">Show after</button></figcaption>
+    </figure>
+    <div class="finding"><strong>137 px</strong><p>That’s how far the bottom of the button moved up. At 1512 × 771, it went from 38 px below the screen edge to 99 px above it. This measures visibility. Booking speed and conversion still need testing.</p></div>
+  </section>
+  <section id="process" class="dark section">
+    <div class="wrap">
+      <div class="spread"><div><div class="eyebrow">02 &nbsp; / &nbsp; Research and AI</div><h2>What happens <br>after booking?</h2></div>
+      <p>I used ChatGPT to group three public passenger reports by task. They gave me questions to explore. They couldn’t tell me how common each issue was, or whether the homepage caused it.</p></div>
+      <div class="evidence">
+        <article><h3>Adding a bag</h3><p>A traveller couldn’t confirm extra baggage online. I put a booking help link next to the services so there’s somewhere to go if a change fails.</p><a class="link" href="https://uk.trustpilot.com/review/airarabia.com?page=4" target="_blank" rel="noopener noreferrer">Trustpilot · 29 Oct 2026 ↗</a></article>
+        <article><h3>Starting again</h3><p>One reviewer lost progress after going back. I kept the recent-search shortcut and made the route, dates and passenger count visible together.</p><a class="link" href="https://www.trustpilot.com/review/airarabia.com?page=7" target="_blank" rel="noopener noreferrer">Trustpilot · 16 Sep 2026 ↗</a></article>
+        <article><h3>Changing a flight</h3><p>A passenger struggled to find new dates after a disruption. In My trip, I grouped flight status and date changes with the reservation.</p><a class="link" href="https://www.reddit.com/r/UAE/comments/1rofhqt/air_arabia_flight_from_shj_to_tbilisi/" target="_blank" rel="noopener noreferrer">Reddit · 8 Mar 2026 ↗</a></article>
+      </div>
+      <details><summary>What I borrowed from four airline homepages</summary><p>I compared Saudia and Emirates for the way they group flight tasks. Qatar Airways showed how to put status updates near support, while Royal Jordanian offered a direct booking lookup. I kept hotel offers secondary and gave each flight task a distinct label.</p></details>
+      <details><summary>How I used ChatGPT with Figma</summary><p>I started with a cabin-window reference and asked for a view with enough dark space for the headline. I then explored seven layouts using a 12-column grid and shared Auto Layout components. Checking the layer positions with ChatGPT caught a 32 px offset in two layouts. I centred the swap control relative to the airport fields so it follows their width.</p></details>
+    </div>
+  </section>
+  <section class="section wrap" id="concepts">
+    <div class="spread"><div><div class="eyebrow">03 &nbsp; / &nbsp; Design exploration</div><h2>Seven ways in.</h2></div><p>What should come first when you land on an airline website? I changed the starting point for each concept, from a traveller with a fixed budget to someone who already has a ticket.</p></div>
+    <div class="choices" role="group" aria-label="Choose a homepage concept">
+      <button type="button" aria-pressed="true">01 Window seat</button><button type="button" aria-pressed="false">02 Direct search</button><button type="button" aria-pressed="false">03 Best fares</button><button type="button" aria-pressed="false">04 Sri Lanka</button><button type="button" aria-pressed="false">05 My trip</button><button type="button" aria-pressed="false">06 Open destination</button><button type="button" aria-pressed="false">07 Clear skies</button>
+    </div>
+    <div class="showcase">
+      <div class="copy">
+        <div aria-live="polite" aria-atomic="true"><span id="number">01 / 07</span>
+        <h3 id="name">Window seat</h3>
+        <p id="rationale">My first choice. The window gives the campaign a focal point while the entire search panel stays visible. The trade-off is less room for promotional copy.</p></div>
+        <div class="controls"><button type="button" id="prev" aria-label="Previous concept">←</button><button type="button" id="next" aria-label="Next concept">→</button><a class="link" id="full" href="../assets/air-arabia/1.webp" target="_blank" rel="noopener">Full image ↗</a></div>
+      </div>
+      <div><div class="screen" tabindex="0" role="region" aria-label="Scrollable homepage design"><img id="design" src="../assets/air-arabia/1.webp" loading="lazy" width="1512" height="2632" alt="Window seat full homepage concept"></div>
+      <p class="hint">Scroll inside the design to see the full homepage.</p></div>
+    </div>
+  </section>
+  <section class="finish section"><div class="wrap spread"><div><div class="eyebrow">04 &nbsp; / &nbsp; Next step</div><h2>What I’d test.</h2></div>
+    <div><p>I’d compare Window seat with Direct search. Can travellers choose Sharjah without including other UAE airports, find a date and get help with a booking? I’d track wrong airport selections, time to search and the first click for support.</p>
+    <a class="pill" href="../assets/air-arabia/Air-Arabia-UX.pdf" download>Download the case study <span aria-hidden="true">↓</span></a></div></div>
+    <p class="wrap note">Independent concept by Mohamed Nishaz, unaffiliated with Air Arabia. The original view is a reconstruction. Redesign imagery is AI-generated. Fares and itineraries are illustrative.</p>
+  </section>
+</main>
+<div data-portfolio-shell="footer"></div>
+</body>
+</html>
